@@ -4,7 +4,9 @@
   "description": "hardhat-circom template",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "circuit": "hardhat circom",
+    "test": "hardhat test",
+    "prove": "hardhat run scripts/deploy.ts"
   },
   "keywords": [],
   "author": "gmchad <chad@ethsd.org>",

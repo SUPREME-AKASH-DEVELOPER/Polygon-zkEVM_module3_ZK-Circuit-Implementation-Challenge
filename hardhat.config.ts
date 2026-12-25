@@ -27,7 +27,7 @@ const config: HardhatUserConfig = {
   networks: {
     zkEVM: {
     url: `https://rpc.cardona.zkevm-rpc.com`,
-    accounts: [process.env.ACCOUNT_PRIVATE_KEY],
+    accounts: process.env.ACCOUNT_PRIVATE_KEY ? [process.env.ACCOUNT_PRIVATE_KEY] : [],
     },
 },
   circom: {
